@@ -27,5 +27,3 @@ After the ships have been positioned, the game proceeds in a series of rounds. I
 * Written in Typescript
 * Websockets for the data exchange between client and server
 * The game stores the highscore, which is the shortest time you need to beat your opponent, permanently on disk
-* Design the grid in an [isometric view](https://phaser.io/content/news/2017/05/creating-isometric-worlds-tutorial-part-1.png)
-  * to realize this, I planned to use [phaser.io](http://phaser.io/) with the [isometric plug-in](http://rotates.org/phaser/iso/)
